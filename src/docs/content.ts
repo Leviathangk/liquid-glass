@@ -3691,6 +3691,20 @@ export const CHANGE_KINDS: ChangeKind[] = ['new', 'improved', 'fixed', 'removed'
 
 const EVERY_RELEASE: Release[] = [
   {
+    version: '4.0.7',
+    date: '2026-12-27',
+    title: t('An image from another site no longer stops the glass.', 'Başka siteden gelen bir görsel artık camı durdurmuyor.'),
+    changes: [
+      {
+        kind: 'fixed',
+        text: t(
+          'Once a page drew an image from another site into a `<canvas>` behind a glass, every glass on the page could stop being drawn. The glass now leaves out a canvas the browser no longer lets it read, and an error in one glass never stops the others: it is written to the console.',
+          'Sayfa, bir camın arkasındaki `<canvas>` öğesine başka siteden bir görsel çizince sayfadaki bütün camlar çizilmez olabiliyordu. Cam artık tarayıcının okumasına izin vermediği tuvali resmine almıyor; bir camdaki hata da ötekileri durdurmuyor, konsola yazılıyor.',
+        ),
+      },
+    ],
+  },
+  {
     version: '4.0.6',
     date: '2026-12-27',
     title: t('Glass that comes into view on a busy page always draws.', 'Yoğun bir sayfada görünüme giren cam artık her zaman çiziliyor.'),
